@@ -68,19 +68,6 @@ lib.mjs                   # conexión, wallet y estado
 05-ver-saldos.mjs
 ```
 
-## Resultado
-- Captura o demo: _agrega aquí tu captura_
-- Transacciones o direcciones en el explorador (devnet): _agrega aquí los enlaces_
-- Qué funcionó: _…_
-- Qué sigue: Probar Token Extensions (visto en el taller) y definir reglas de cuándo se otorgan puntos.
-
-## Preguntas para revisar (taller ↔ proyecto)
-- [ ] ¿Dónde vive el saldo de una persona: en su wallet o en su ATA?
-- [ ] ¿Qué pasa con el suministro si cierro la emisión?
-- [ ] ¿Por qué conviene Freeze Authority nula para puntos?
-- [ ] Probado en Devnet de principio a fin
-
 ## Notas
-- Solo Devnet: no uses claves ni fondos reales. Nunca subas tu `keypair` ni tu `.env` (están en `.gitignore`).
-- Las versiones de paquetes y comandos se escribieron a partir del temario del taller; si algo cambió, revisa la guía y ajusta.
+- Solo Devnet: No se usaron las claves ni fondos reales. No se subiran las `keypair` ni las `.env` (están en `.gitignore`).
 - Proyecto de aprendizaje: JavaScript (Node).
